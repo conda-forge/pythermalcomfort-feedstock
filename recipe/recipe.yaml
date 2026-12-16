@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "4.9.0"
+  version: "4.9.1"
 
 package:
   name: pythermalcomfort
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/pythermalcomfort/pythermalcomfort-${{ version }}.tar.gz
-  sha256: 67f483cad229671c7e7a19beda34c50b31307f18b077f6b3f8f57a31a6859731
+  sha256: afb0cb3ff7513b4929f7b8fbe15718e2333502755a4805d08a59fe09cb3f0a7d
 
 build:
   number: 0
